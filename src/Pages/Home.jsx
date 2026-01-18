@@ -9,11 +9,14 @@ import { AuthContext } from "../component/AuthContext"
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
+import { useNavigate } from "react-router-dom"
+
 
 export default function Home(){
   const {user ,loading}=useContext(AuthContext)
     const [data,setdata]=useState([])
     const [usercount,setUsercount]=useState({})
+    const navigate=useNavigate()
    
     useEffect(()=>{
         const fetch=async()=>{
@@ -102,7 +105,9 @@ export default function Home(){
 
             <div className="w-80 hover:shadow-teal-200 hover:shadow-xl  sm:w-60 md:w-100 overflow-hidden rounded-2xl shadow shadow-gray-400 ">
 
-                <div>
+                <div onClick={()=>{
+                  navigate('/electronics')
+                }}>
                     
                 <img className=" h-full w-full object-cover" src="https://i.ibb.co.com/tMB3v1sV/modern-stationary-collection-arrangement.jpg" alt="modern stationary collection arrangement" border="0"></img><img src="" alt="" />
                 </div>

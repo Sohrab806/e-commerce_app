@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState,useEffect } from "react";
 import AdminLayout from "./AdminLayout";
 import { Plug,Shirt,BookMarked } from "lucide-react";
 import axios from "axios";
@@ -57,7 +57,7 @@ export default function ProductEntry(){
 
  const handlesubmit=async(e)=>{
     e.preventDefault()
-    let imgUrl='';
+    let imgUrl=null;
     console.log('image came')
     if(image){
         const formData=new FormData()

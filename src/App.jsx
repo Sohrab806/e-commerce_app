@@ -10,6 +10,7 @@ import Dashboard from './AdminPanel/Dasboard'
 import ProductList from './AdminPanel/ProductList'
 import ClothingEntry from './AdminPanel/ClothingEntry'
 import Protectedroute from './component/Protectedroute'
+import ProductDisplay from './Pages/ProductDisplay'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -17,6 +18,7 @@ function App() {
     <Router>
       <Routes>
         <Route path='/login' element={<Login/>}/>
+        <Route path='/electronics' element={<ProductDisplay/>}/>
         <Route path='/register' element={<Register/>}/>
         <Route path='/layout' element={<Layout/>}/>
         <Route path='/home' element={  <Protectedroute> <Home/> </Protectedroute>} />

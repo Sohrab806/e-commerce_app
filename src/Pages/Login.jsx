@@ -54,7 +54,7 @@ console.log('res',res)
 const handleChange=(e)=>{
 
     setvalue(
-        {  ...value ,
+        {  ...value,
             [e.target.name]:e.target.value
         }
     )
