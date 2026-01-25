@@ -10,7 +10,7 @@ const [value,setvalue]=useState([])
            try{
             const res=await axios.get('http://localhost:8080/product/electronics/list')
             console.log(res.data)
-            setvalue(res.data.electro)
+            setvalue(res.data.products)
         }catch(e){
             if(e.response){
              alert('failed to fetch data : ',e.response.data.messae)

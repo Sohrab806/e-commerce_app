@@ -25,7 +25,7 @@ export const AuthProvider = ({ children }) => {
           Authorization: `Bearer ${token}`,
         },
       });
-      console.log(res)
+      
       setUser(res.data.user);  // store user info
     } catch (err) {
       console.error("Failed to load user", err);

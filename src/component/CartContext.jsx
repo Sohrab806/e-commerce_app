@@ -22,10 +22,22 @@ export const CartProvider = ({ children }) => {
   const removeFromCart = (id) => {
     setCartItems((prev) => prev.filter((p) => p._id !== id));
   };
+   
+
+const deductFromCart = (item) => {
+  setCartItems((prev) => {
+    return prev
+      .map((p) =>
+        p._id === item._id ? { ...p, qty: p.qty - 1 } : p
+      )
+      .filter((p) => p.qty > 0); // remove if qty is 0
+  });
+};
+
 
   return (
     <CartContext.Provider
-      value={{ cartOpen, setCartOpen, cartItems, addToCart, removeFromCart }}
+      value={{ deductFromCart, cartOpen, setCartOpen, cartItems, addToCart, removeFromCart }}
     >
       {children}
     </CartContext.Provider>

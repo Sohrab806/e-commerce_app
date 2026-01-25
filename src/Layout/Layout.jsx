@@ -54,7 +54,7 @@ const timeout=setTimeout(()=>{
 
             <div className=" lg:block hidden">
                 <ul className=" flex w-70 justify-around  ">
-                    <Link><li>Home</li></Link>
+                    <Link to={'/'}><li>Home</li></Link>
                     <Link><li>Products</li></Link>
                     <Link><li>about</li></Link>
                     <Link><li>contact</li></Link>
